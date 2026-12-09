@@ -650,3 +650,10 @@ ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=
     raise ReadTimeout(e, request=request)
 requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)
 
+--- 2026-12-10 04:10 IST slot=morning
+RuntimeError: Video length 60s is outside the allowed range
+Traceback (most recent call last):
+  File "/home/runner/work/multitoon-shorts/multitoon-shorts/pipeline.py", line 594, in main
+    raise RuntimeError(f"Video length {total:.0f}s is outside the allowed range")
+RuntimeError: Video length 60s is outside the allowed range
+
