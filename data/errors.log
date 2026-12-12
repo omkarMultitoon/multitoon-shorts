@@ -697,3 +697,12 @@ Traceback (most recent call last):
     raise RuntimeError("All image sources failed: " + " | ".join(errs[-3:]))
 RuntimeError: All image sources failed: pollinations: Pollinations 402 | pollinations: Pollinations 402
 
+--- 2026-12-12 14:34 IST slot=evening
+RuntimeError: All image sources failed: pollinations: Pollinations 500 | pollinations: Pollinations 402
+Traceback (most recent call last):
+  File "/home/runner/work/multitoon-shorts/multitoon-shorts/pipeline.py", line 599, in main
+    make_image(sc, story["style"], p, seed=int(hashlib.md5(key.encode()).hexdigest(), 16) % 10**6,
+  File "/home/runner/work/multitoon-shorts/multitoon-shorts/pipeline.py", line 319, in make_image
+    raise RuntimeError("All image sources failed: " + " | ".join(errs[-3:]))
+RuntimeError: All image sources failed: pollinations: Pollinations 500 | pollinations: Pollinations 402
+
